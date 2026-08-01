@@ -24,7 +24,7 @@ group by
 Having
     demand_count > 100
 order by 
-    median_salary desc
+    median_salary asc
 limit 25;
 
             limit 25;
