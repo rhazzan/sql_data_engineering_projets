@@ -21,7 +21,7 @@ where
 group by 
     sd.skills
 order by 
-    demand_count desc
+    demand_count asc
 limit 10;
 
 ┌────────────┬──────────────┐
